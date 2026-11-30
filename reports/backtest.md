@@ -70,17 +70,17 @@ Season 2026-27, one gameweek ahead. FPL's prediction is scored only where our
 collector saved it before that gameweek's deadline, so it could not have seen the result.
 Every method is scored on the same rows.
 
-Gameweeks (4): 8-11. Players: 441. Rows: 1700 per method.
+Gameweeks (5): 8-12. Players: 442. Rows: 2112 per method.
 Gameweeks left out, with no FPL prediction saved before the deadline: 1-7.
 
 | Method | MAE | Rows |
 |---|---|---|
-| SQL model v1 (v_xp) | 1.845 | 1700 |
-| Forecast v2 (v_xp2) | 1.782 | 1700 |
-| Last-5 average | 1.875 | 1700 |
-| FPL's prediction, saved before kick-off | 1.829 | 1700 |
+| SQL model v1 (v_xp) | 1.856 | 2112 |
+| Forecast v2 (v_xp2) | 1.793 | 2112 |
+| Last-5 average | 1.883 | 2112 |
+| FPL's prediction, saved before kick-off | 1.828 | 2112 |
 
-Verdict: too early to call. This is a small, growing sample: under 5 gameweeks, so read it as an early sign, not proof.
+Verdict: Forecast v2 (v_xp2) has the lowest error so far. This is still a small, growing sample.
 
 ## Caveats
 
